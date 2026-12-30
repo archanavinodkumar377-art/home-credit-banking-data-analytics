@@ -32,15 +32,14 @@ The project examines eight datasets:
 
 1. `application_train.csv`
 2. `application_test.csv`
-3. `bureau.csv`
+3. `bureau_verified2.csv`
 4. `previous_application.csv`
 5. `bureau_balance.csv`
 6. `POS_CASH_balance.csv`
 7. `installments_payments.csv`
 8. `credit_card_balance.csv`
 
-The original datasets are not included in this repository.
-
+**Note:** The original datasets are not included in this repository due to their large file sizes. They must be obtained separately from the original data source to run the project.
 ## Analytical Approach
 
 ### 1. Data Profiling and Quality Assessment

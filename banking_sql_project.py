@@ -8191,7 +8191,7 @@ print("=" * 75)
 
 import os
 
-file_path = "credit_card_balance.csv"
+file_path = str(BASE_DIR / "credit_card_balance.csv")
 
 print("\n" + "=" * 75)
 print("CREDIT CARD BALANCE - DATASET PROFILING")
